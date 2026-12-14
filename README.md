@@ -119,3 +119,16 @@ Yenepoya Institute of Arts, Science, Commerce and Management
 
 Academic Project – Bachelor of Computer Applications (BCA)
 
+## Project Screenshots
+
+### Home Page
+![Home Page](static/Screenshot%202026-12-14%20182135.png)
+
+### Prediction Page
+![Prediction Page](static/Screenshot%202026-12-14%20182242.png)
+
+### Dashboard
+![Dashboard](static/Screenshot%202026-12-14%20182353.png)
+
+### Prediction History
+![Prediction History](static/Screenshot%202026-12-14%20182341.png)
